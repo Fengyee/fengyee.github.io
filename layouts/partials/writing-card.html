@@ -1,0 +1,12 @@
+<a class="writing-card" href="{{ .RelPermalink }}">
+  {{ with .Resources.GetMatch "featured.*" }}
+    {{ $cover := .Resize "900x webp q92" }}
+    <img src="{{ $cover.RelPermalink }}" width="{{ $cover.Width }}" height="{{ $cover.Height }}" loading="lazy" alt="">
+  {{ end }}
+  <div>
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+    <h3>{{ .Title }}</h3>
+    <p>{{ .Summary | plainify }}</p>
+    <span>Read article <span aria-hidden="true">→</span></span>
+  </div>
+</a>

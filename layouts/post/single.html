@@ -1,0 +1,77 @@
+{{ define "main" }}
+<article class="essay">
+  <header class="essay-lead">
+    <div>
+      <a class="essay-back" href="{{ .Parent.RelPermalink }}">← {{ .Parent.Title }}</a>
+      <h1>{{ .Title }}</h1>
+      <p>{{ .Summary | plainify }}</p>
+      <div class="essay-meta">
+        {{ delimit .Params.authors ", " }} ·
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+        · {{ .ReadingTime }} min read
+      </div>
+    </div>
+    {{ with .Resources.GetMatch "featured.*" }}
+      {{ $cover := .Resize "1280x webp q92" }}
+      <img src="{{ $cover.RelPermalink }}" width="{{ $cover.Width }}" height="{{ $cover.Height }}" alt="{{ $.Params.image.alt_text }}" fetchpriority="high">
+    {{ end }}
+  </header>
+  {{ with .Params.tldr }}
+  <aside class="essay-tldr" aria-label="Article summary">
+    <strong>TL;DR</strong>
+    <p>{{ . | markdownify }}</p>
+  </aside>
+  {{ end }}
+  <div class="essay-layout">
+    {{ if .Fragments.Headings }}
+    <details class="essay-contents" open data-pagefind-ignore>
+      <summary>Contents</summary>
+      {{ .TableOfContents }}
+    </details>
+    {{ end }}
+    <div class="essay-body">{{ .Content }}</div>
+  </div>
+  <dialog class="essay-lightbox" aria-label="Enlarged figure">
+    <form method="dialog"><button aria-label="Close figure">×</button></form>
+    <img alt="">
+  </dialog>
+</article>
+<script>
+  (() => {
+    const contents = document.querySelector('.essay-contents');
+    if (contents) {
+      const desktop = matchMedia('(min-width: 1000px)');
+      const update = () => { contents.open = desktop.matches; };
+      update();
+      desktop.addEventListener('change', update);
+      const links = Array.from(contents.querySelectorAll('a'));
+      const sections = links.map(link => document.getElementById(decodeURIComponent(link.hash.slice(1))));
+      const highlight = () => {
+        const active = sections.findLastIndex(section => section && section.getBoundingClientRect().top <= 155);
+        links.forEach((link, i) => {
+          if (i === active) link.setAttribute('aria-current', 'location');
+          else link.removeAttribute('aria-current');
+        });
+      };
+      window.addEventListener('scroll', highlight, {passive: true});
+      highlight();
+    }
+    const dialog = document.querySelector('.essay-lightbox');
+    const image = dialog.querySelector('img');
+    document.querySelectorAll('.essay-body figure a').forEach(link => {
+      link.addEventListener('click', event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || !dialog.showModal) return;
+        event.preventDefault();
+        image.src = link.href;
+        image.alt = link.querySelector('img').alt;
+        dialog.showModal();
+      });
+    });
+    dialog.addEventListener('click', event => {
+      if (event.target === dialog) dialog.close();
+      if (event.target === image) image.classList.toggle('expanded');
+    });
+    dialog.addEventListener('close', () => image.classList.remove('expanded'));
+  })();
+</script>
+{{ end }}

@@ -161,6 +161,18 @@
   </section>
   {{ end }}
 
+  {{ with site.GetPage "/post" }}
+    {{ with first 1 .RegularPages.ByDate.Reverse }}
+    <section class="academic-wrap home-section" aria-labelledby="writing-heading">
+      <div class="section-heading compact">
+        <h2 id="writing-heading">Latest writing</h2>
+        <a href="{{ "post/" | relURL }}">Blog <span aria-hidden="true">↗</span></a>
+      </div>
+      {{ range . }}{{ partial "writing-card.html" . }}{{ end }}
+    </section>
+    {{ end }}
+  {{ end }}
+
   {{/* ---------- About & experience ---------- */}}
   <div class="home-tint">
     <section id="background" class="academic-wrap home-section about-grid" aria-label="About">

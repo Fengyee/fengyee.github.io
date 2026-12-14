@@ -1,0 +1,8 @@
+{{ $url := printf "images/%s/%s.png" .Page.File.ContentBaseName (.Get "src") }}
+{{ $img := imageConfig (printf "static/%s" $url) }}
+<figure>
+  <a href="{{ $url | relURL }}" aria-label="Enlarge figure: {{ .Get "alt" }}">
+    <img src="{{ $url | relURL }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" alt="{{ .Get "alt" }}">
+  </a>
+  <figcaption>{{ with .Get "label" }}<strong>{{ . }}.</strong> {{ end }}{{ .Get "caption" }}</figcaption>
+</figure>

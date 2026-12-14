@@ -257,3 +257,158 @@ footer.container a { color: #0b6e8f; }
   .academic-home .life-card img { width: 112px; aspect-ratio: 1; min-height: 0; align-self: stretch; }
   .academic-home .life-body { padding: 14px 16px; }
 }
+
+/* Research writing */
+.writing-card, .writing-index, .essay {
+  font-family: "Inter var", Inter, system-ui, sans-serif;
+  font-optical-sizing: auto;
+}
+
+.writing-card h3 { text-wrap: balance; }
+.writing-index, .essay {
+  width: min(1140px, calc(100% - 64px));
+  margin: 0 auto;
+  color: #142331;
+  padding: 64px 0 80px;
+}
+.essay { padding-top: 24px; }
+.writing-index { max-width: 1020px; }
+.writing-index h1, .essay h1 {
+  font-size: clamp(2.35rem, 3.75vw, 3.25rem);
+  letter-spacing: -.038em;
+  line-height: 1.12;
+  font-weight: 640;
+  text-wrap: balance;
+}
+.writing-index h1 { margin-bottom: 42px; }
+.writing-card, .essay-lead {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: clamp(30px, 5vw, 72px);
+  align-items: center;
+}
+.writing-card {
+  grid-template-columns: minmax(230px, 33%) 1fr;
+  border-top: 1px solid #dce3e7;
+  padding-top: 28px;
+  text-decoration: none;
+}
+.writing-card + .writing-card { margin-top: 32px; }
+.writing-card img, .essay-lead img { width: 100%; height: auto; border-radius: 12px; }
+.writing-card time, .essay-meta { color: #546574; font-size: 14px; }
+.writing-card h3, .academic-home .writing-card h3 {
+  color: #111a22;
+  margin: 8px 0;
+  font-size: clamp(23px, 2.5vw, 32px);
+  font-weight: 680;
+  line-height: 1.2;
+  letter-spacing: -.03em;
+}
+.writing-card:hover h3, .academic-home .writing-card:hover h3 { color: #0b6e8f; }
+.writing-card p, .academic-home .writing-card p {
+  color: #425462;
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 0 0 14px;
+  max-width: 64ch;
+}
+.writing-card span, .essay-back { color: #0b6e8f; font-weight: 600; font-size: 15px; }
+.essay-lead { grid-template-columns: 1.28fr 1fr; border-bottom: 1px solid #dce3e7; padding-bottom: 46px; }
+.essay h1 { margin: 16px 0; }
+.essay-lead p { color: #415769; font-size: clamp(17px,1.45vw,19px); line-height: 1.55; margin: 0 0 18px; }
+.essay-lead:has(+ .essay-tldr) { border-bottom: 0; padding-bottom: 32px; }
+.essay-tldr {
+  display: flex;
+  align-items: baseline;
+  gap: 26px;
+  padding: 18px 24px;
+  background: #eff6f6;
+  color: #233a46;
+  border-left: 3px solid #14788a;
+  border-radius: 0 10px 10px 0;
+}
+.essay-tldr > strong { color: #08637a; font-size: 15px; letter-spacing: .035em; white-space: nowrap; }
+.essay-tldr p { margin: 0; font-size: 16px; line-height: 1.65; }
+.essay-layout { display: grid; grid-template-columns: minmax(0, 790px) 278px; gap: 5%; margin-top: 42px; }
+.essay-contents {
+  grid-column: 2;
+  grid-row: 1;
+  position: sticky;
+  top: 106px;
+  max-height: calc(100vh - 130px);
+  overflow: auto;
+  align-self: start;
+  color: #536372;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.essay-contents summary { color: #142331; font-weight: 650; cursor: pointer; padding: 5px 0; }
+.essay-contents ul { list-style: none; padding: 0; margin: 0; }
+.essay-contents ul ul { padding-left: 12px; font-size: 13px; }
+.essay-contents nav { margin-top: 10px; }
+.essay-contents a { display: block; border-left: 2px solid #e0e7eb; padding: 5px 10px; }
+.essay-contents nav > ul > li > a { font-weight: 600; color: #243849; margin-top: 5px; }
+.essay-contents nav a[aria-current] { background: #eff6f6; color: #086383; }
+.essay-contents a:hover, .essay-contents a[aria-current] { color: #086383; border-color: #0b6e8f; }
+.essay-body {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+  font-size: 17.5px;
+  line-height: 1.76;
+  letter-spacing: -.008em;
+  color: #24333f;
+}
+.essay-body p { max-width: 700px; margin: 0 auto 1.15em; }
+.essay-body h2, .essay-body h3 {
+  font-weight: 640;
+  color: #122332;
+  font-size: clamp(26px, 2.55vw, 32px);
+  letter-spacing: -.035em;
+  line-height: 1.2;
+  scroll-margin-top: 30px;
+  max-width: 700px;
+  margin: 1.85em auto .7em;
+  text-wrap: balance;
+}
+.essay-body h2 { border-top: 1px solid #dce3e7; padding-top: 1em; }
+.essay-body h3 { font-size: 22px; letter-spacing: -.022em; margin-top: 1.7em; }
+.essay-body strong, .essay-tldr strong { font-weight: 640; }
+.essay-body figcaption strong { color: #08637a; }
+.essay-body a { color: #076789; text-decoration: underline; text-underline-offset: .16em; }
+.essay-body a:hover { color: #07485d; }
+.essay-body figure { margin: 36px auto; }
+.essay-body figure img { width: 100%; height: auto; cursor: zoom-in; }
+.essay-body figcaption, .essay-body hr ~ p {
+  font-size: 14.5px;
+  line-height: 1.6;
+  letter-spacing: 0;
+  color: #52626f;
+  max-width: 700px;
+  margin: 14px auto;
+}
+.essay-body hr { margin: 48px auto 24px; max-width: 700px; }
+.essay-body .katex { font-size: 1.1em; letter-spacing: normal; }
+.essay-body .katex-display { overflow-x: auto; padding: .4em 0; }
+.essay-lightbox { position: fixed; margin: auto; border: 0; background: white; max-width: 96vw; max-height: 94vh; padding: 36px 10px 10px; border-radius: 10px; }
+.essay-lightbox::backdrop { background: rgb(12 24 32 / 83%); }
+.essay-lightbox img { cursor: zoom-in; max-width: 91vw; max-height: 82vh; }
+.essay-lightbox img.expanded { cursor: zoom-out; max-width: none; max-height: none; width: max(960px, 145vw); }
+.essay-lightbox button { position: absolute; top: 2px; right: 8px; font: 28px/1 system-ui; padding: 0 8px; color: #162331; }
+body:has(.essay-lightbox[open]) { overflow: hidden; }
+@media (max-width: 999px) {
+  .essay-layout { display: block; margin-top: 20px; }
+  .essay-contents { position: static; max-height: none; margin: 0 auto 26px; max-width: 700px; border-bottom: 1px solid #dce3e7; padding-bottom: 14px; }
+}
+@media (max-width: 760px) {
+  .writing-index, .essay { width: calc(100% - 40px); padding: 30px 0 50px; }
+  .writing-card, .essay-lead { grid-template-columns: 1fr; gap: 20px; }
+  .essay-lead, .essay-lead:has(+ .essay-tldr) { padding-bottom: 22px; }
+  .essay-tldr { flex-direction: column; gap: 5px; padding: 15px 18px; }
+  .essay-tldr p { font-size: 16px; }
+  .essay h1 { margin: 14px 0; font-size: clamp(30px, 8.2vw, 38px); }
+  .essay-lead p { margin-bottom: 16px; }
+  .essay-body { font-size: 16.5px; line-height: 1.7; }
+  .essay-body figure { margin-block: 26px; }
+  .essay-body h3 { font-size: 20px; }
+}
