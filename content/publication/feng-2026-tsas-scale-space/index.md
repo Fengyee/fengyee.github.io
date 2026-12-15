@@ -34,7 +34,6 @@ links:
    url: 'https://dl.acm.org/doi/10.1145/3812549'
 
 url_poster: ''
-url_project: 'https://fengyee.github.io/tin-scale-space'
 url_slides: ''
 
 # Featured image

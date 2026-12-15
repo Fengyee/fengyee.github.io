@@ -1,6 +1,7 @@
 ---
 title: Teaching & Service
 date: 2024-09-15
+summary: 'Guest lectures, teaching assistant roles, conference reviewing and other service by Haoan Feng.'
 ---
 
 ## Academic Services

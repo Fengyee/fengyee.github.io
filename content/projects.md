@@ -2,6 +2,9 @@
 title: 'Projects'
 date: 2024-05-19
 type: landing
+# Keep the docs sidebar to one "Projects" entry (the /project/ section).
+sidebar:
+  hidden: true
 
 design:
   # Section spacing

@@ -29,7 +29,7 @@ url_pdf: 'https://arxiv.org/pdf/2406.00227'
 links:
  - name: Blog
    url: /post/implicit-terrain-speedup/
- - name: Arxiv
+ - name: arXiv
    url: 'https://arxiv.org/abs/2406.00227'
 
 url_poster: 'ImplicitTerrain_poster.pdf'
