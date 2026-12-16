@@ -30,6 +30,6 @@ title: News Archive
 
 * **[Aug. 2024]** We have one [paper](https://arxiv.org/abs/2409.06638) accepted as an **oral presentation** at [ACM SIGSPATIAL 2024](https://sigspatial2024.sigspatial.org/). See you in Atlanta! 🎤
 
-* **[Apr. 2024]** Our paper [ImplicitTerrain](https://fengyee.github.io/implicit-terrain/) is accepted as **Oral presentation** at [INRV2024 (CVPR2024)](https://inrv.github.io/). See you @Seattle. 🌄
+* **[Apr. 2024]** Our paper [ImplicitTerrain](https://fengyee.github.io/implicit-terrain/) is accepted as an **oral presentation** at [INRV 2024](https://inrv.github.io/), a CVPR 2024 workshop. See you in Seattle! 🌄
 
 * **[Aug. 2021]** First day at [University of Maryland, College Park](https://www.umd.edu/), working with [Prof. Leila De Floriani](https://users.umiacs.umd.edu/~deflo/). 🎓
