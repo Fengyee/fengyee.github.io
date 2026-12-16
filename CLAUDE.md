@@ -41,7 +41,7 @@ All site content lives in `content/` as Markdown with YAML front matter:
 - `content/event/<slug>/index.md` — Conference talks and presentations.
 - `content/project/<slug>/index.md` — Project showcases.
 - `content/experience.md`, `content/services.md`, `content/projects.md` — Standalone pages for CV-style sections.
-- `content/teaching/` — Teaching materials (e.g., JS tutorial).
+- Teaching and service history is the standalone page `content/services.md` (the old template `content/teaching/` demo is in `archive/`).
 
 ### Configuration
 

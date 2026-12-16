@@ -10,7 +10,7 @@ publication_types:
 url_pdf: feng-2020-linear.pdf
 ---
 
-Advisor: [Prof. Long Quan](https://www.cse.ust.hk/~quan/) at [Hong Kong University of Science and Technology](https://hkust.edu.hk/).
+Advisor: [Prof. Long Quan](https://home.cse.ust.hk/~quan/) at [Hong Kong University of Science and Technology](https://hkust.edu.hk/).
 
 {{% callout note %}}
 This page is under construction.

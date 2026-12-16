@@ -1,6 +1,7 @@
 ---
 title: 'Experience'
 date: 2024-09-15
+summary: 'Education, research internships, skills and awards of Haoan Feng, a PhD candidate in Computer Science at the University of Maryland, College Park.'
 type: landing
 
 design:

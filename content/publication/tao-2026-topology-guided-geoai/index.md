@@ -11,8 +11,9 @@ publishDate: '2026-10-03'
 lastmod: '2026-10-22'
 publication_types:
   - paper-conference
-publication: 'In *The 1st ACM SIGSPATIAL Student Challenge on Open Agents with Spatial Intelligence for Social Good (OASIS 2026)*, to appear'
-publication_short: 'In *ACM SIGSPATIAL 2026 Workshop / Student Challenge (OASIS)*, to appear'
+doi: '10.1145/3849739.3856761'
+publication: 'In *The 1st ACM SIGSPATIAL Student Challenge on Open Agents with Spatial Intelligence for Social Good (OASIS 2026)*'
+publication_short: 'In *ACM SIGSPATIAL 2026 Workshop / Student Challenge (OASIS)*'
 abstract: "Open-world geographic artificial intelligence (GeoAI) agents can transform public geospatial data into accessible decision support for real-world challenges, but must balance autonomous reasoning with reliable spatial analysis and human oversight. We present a topology-guided GeoAI agentic framework for urban flood screening that takes a place name, drawn region, or uploaded boundary and returns ranked candidate basins with an interactive map and report. A deterministic controller retrieves public elevation, rainfall, soil, land-cover, exposure, and infrastructure layers, extracts terrain depressions with discrete Morse theory, and ranks basins with a relative flood-priority score. The language model acts only at recorded decision points: selecting a persistence threshold from a precomputed candidate table, drafting recommendations from computed evidence, and reviewing each recommendation against the same evidence. Three human-in-the-loop checkpoints let users revise the threshold, factor weights, or recommendation. In a College Park, Maryland case study, the selected threshold reduced 278 raw terrain minima to 70 basins, with 77% of these basins' lowest points also identified as sinks by a separately computed eight-direction (D8) flow-routing model. Across four further study areas, agreement ranged from 61% to 83%. By combining open data, explicit spatial reasoning, traceable evidence, and human oversight, the framework enables transparent first-pass flood screening while keeping consequential recommendations inspectable and user-controlled."
 summary: 'A topology-guided GeoAI agentic framework combining public geospatial data, deterministic terrain analysis, evidence-grounded LLM decisions, and human oversight for urban flood screening. Top-10 finalist at OASIS 2026.'
 tags:
@@ -44,4 +45,4 @@ The framework starts from a place name or boundary, retrieves public geospatial 
 
 The evaluation covers five study areas. In College Park, persistence-based simplification reduced 278 raw terrain minima to 70 candidate basins; 77% of the retained basin minima also coincided with D8 sinks. Agreement ranged from 61% to 83% in the four additional areas. The highest-priority College Park basin remained first under all four tested weighting schemes. These are checks of consistency and ranking sensitivity, rather than validation against observed flood events; the scores support preliminary screening and are not calibrated flood probabilities.
 
-The [preprint is available on arXiv](https://arxiv.org/abs/2610.30660), posted October 22, 2026. The accepted OASIS 2026 paper has the assigned ACM DOI `10.1145/3849739.3856761`.
+The [preprint is available on arXiv](https://arxiv.org/abs/2610.30660), posted October 22, 2026. The OASIS 2026 paper has the ACM DOI [10.1145/3849739.3856761](https://doi.org/10.1145/3849739.3856761).

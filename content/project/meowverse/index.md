@@ -9,13 +9,13 @@ tags:
   - visionOS
 
 image:
-  caption: 'Development-build screenshots (iOS simulator, Nov. 15, 2026); some screens may not be in the current TestFlight build yet.'
+  caption: 'Development-build screenshots (iOS simulator, Nov. 15, 2026); some screens may differ from the App Store release.'
   focal_point: Center
 
 links:
-  - name: TestFlight beta
-    url: 'https://testflight.apple.com/join/WCuPQFsm'
-  - name: Web demo
+  - name: App Store
+    url: 'https://apps.apple.com/app/id6834215505'
+  - name: Website
     url: 'https://fengyee.github.io/meowverse/'
   - name: Source (core)
     url: 'https://github.com/Fengyee/meowverse-core'
@@ -23,7 +23,7 @@ links:
 # Homepage "Outside the lab" card (layouts/partials/blox/academic-home.html)
 home_kicker: 'iPhone & iPad app · Apple Vision Pro in development'
 home_tagline: 'Let your photos grow into your cat’s little world.'
-home_meta: 'Shipped to TestFlight · Swift 6 · SwiftUI · RealityKit · 344 core-library tests'
+home_meta: 'On the App Store · Swift 6 · SwiftUI · RealityKit · 344 core-library tests'
 home_screens:
   - screen-room.jpg
   - screen-memories.jpg
@@ -31,10 +31,10 @@ home_screens:
 
 **Meowverse** turns a growing pile of cat photos into a small room your cat lives in. File photos into the furniture your cat actually uses, such as the sofa it naps on or the sunny windowsill, and tap that piece later to revisit them. You can also rearrange the room, play with your cat using a feather wand, or keep a pixel cat on your Lock Screen.
 
-- **Native iOS and iPadOS 18+ app.** Swift 6, a SwiftUI interface, and a RealityKit renderer; English and Simplified Chinese.
+- **Native iOS and iPadOS 26+ app.** Swift 6, a SwiftUI interface, and a RealityKit renderer; English and Simplified Chinese.
 - **On-device suggestions, your final say.** Apple's Vision framework suggests furniture from a preset catalog on your device; you confirm every choice. It is not photo-to-3D reconstruction.
 - **Apple Vision Pro support in development.** We are bringing Meowverse to Apple Vision Pro.
-- **Now in beta.** TestFlight build 0.1.0 (3), November 2026. A [web demo](https://fengyee.github.io/meowverse/) shows the earlier feature set.
+- **Now on the App Store.** Version 1.0 is [on the App Store](https://apps.apple.com/app/id6834215505). The early web demo has been retired; the [Meowverse website](https://fengyee.github.io/meowverse/) has the details.
 - **Source-available core.** The [MeowverseCore](https://github.com/Fengyee/meowverse-core) library (data model, photo handling, catalog and grid rules, persistence, backup validation) is public under the PolyForm Noncommercial License 1.0.0, with 344 passing tests.
 - **Built with AI coding agents.** I set the product direction and ship the releases; Claude (Anthropic) and Codex (OpenAI) helped with code and documentation. Creative ideas by Omucat.
 

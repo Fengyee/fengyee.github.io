@@ -30,7 +30,7 @@ summary: 'Best Paper Runner-Up at ACM SIGSPATIAL 2024. A scale-space method that
 url_pdf: 'https://arxiv.org/pdf/2409.06638'
 
 links:
- - name: Arxiv
+ - name: arXiv
    url: 'https://arxiv.org/abs/2409.06638'
 
 url_poster: ''
@@ -59,5 +59,5 @@ image:
 # slides: example
 ---
 {{% callout note %}}
-You can find the slides and a 15 mins presentation on the project page [here](https://fengyee.github.io/tin-scale-space).
+You can find the slides and a 15-minute presentation on the project page [here](https://fengyee.github.io/tin-scale-space).
 {{% /callout %}}

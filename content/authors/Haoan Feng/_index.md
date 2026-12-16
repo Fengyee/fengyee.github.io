@@ -69,7 +69,7 @@ education:
     date_end: 2020-05-31
     summary: |
       GPA: 3.9/4.3  
-      Advised by <a href="https://www.cse.ust.hk/~quan/">Prof. Long Quan</a>  
+      Advised by <a href="https://home.cse.ust.hk/~quan/">Prof. Long Quan</a>  
       Thesis on *Linear structure vectorization in large-scale landscape point cloud*.
   - area: BEng Dual Major in Computer Science Engineering and Electronic and Computer Engineering
     institution: Hong Kong University of Science and Technology
@@ -190,7 +190,7 @@ skills:
     color_border: '#f0bf23'
     items:
       - name: Building apps with AI agents
-        description: 'Latest: [Meowverse](/project/meowverse/), an iPhone & iPad app now in TestFlight beta.'
+        description: 'Latest: [Meowverse](/project/meowverse/), an iPhone & iPad app now on the App Store.'
         icon: device-phone-mobile
         # Shown as its own card on the homepage, so not repeated as a chip there.
         hide_on_home: true
@@ -224,6 +224,6 @@ I am a Ph.D. candidate in Computer Science at the [University of Maryland, Colle
 
 I have pursued this question across very different kinds of data: neural fields and topology-aware analysis for terrain and scientific data and, during two internships at [Dolby Laboratories' Advanced Technology Group](https://www.dolby.com/), geometry for video-language models and native 3D assets for volumetric video. The common thread is turning raw samples into structure that downstream systems can use.
 
-Before UMD, I studied 3D vision and graphics with [Prof. Long Quan](https://www.cse.ust.hk/~quan/) at [HKUST](https://hkust.edu.hk/) (BEng, MPhil). I am drawn to work where frontier research turns into real products, and I am looking for full-time research scientist or engineer roles starting in Summer 2027.
+Before UMD, I studied 3D vision and graphics with [Prof. Long Quan](https://home.cse.ust.hk/~quan/) at [HKUST](https://hkust.edu.hk/) (BEng, MPhil). I am drawn to work where frontier research turns into real products, and I am looking for full-time research scientist or engineer roles starting in Summer 2027.
 
 > "Topology is precisely the mathematical discipline that allows the passage from local to global."    — René Thom

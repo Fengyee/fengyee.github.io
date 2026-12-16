@@ -20,6 +20,6 @@ summary: 'An unsupervised video object segmentation method that learns discrimin
 url_pdf: 'https://arxiv.org/pdf/2008.01270'
 
 links:
-- name: Arxiv
+- name: arXiv
   url: 'https://arxiv.org/abs/2008.01270'
 ---

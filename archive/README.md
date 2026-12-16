@@ -8,6 +8,7 @@ To restore an item, move it back to the path noted below.
 | --- | --- | --- |
 | `project/{YelpVis-hackathon,cmcs734-infovis,comp5411-adv-graphics,ug-fyp}/` | `content/project/` | 2026-11-20 — "under construction" course projects |
 | `awards.yaml` | `awards:` in `content/authors/Haoan Feng/_index.md` | 2026-11-20 — 2015 undergraduate scholarships |
+| `teaching/js/` | `content/teaching/js/` | 2026-12-15 — Hugo Blox "Learn JavaScript" demo page left from the template |
 
 Not archived: superseded CVs (`cv_2026_03` … `cv_2026_10`) stay in `static/uploads/`, unlinked, so old links
 shared in applications keep working; `/cv/` always points to the current one. The former "Structured
