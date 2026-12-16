@@ -11,6 +11,7 @@ highlight_name: true
 
 date: '2026-11-19'
 publishDate: '2026-11-19'
+venue_label: 'arXiv preprint · 2026'
 publication_types:
 - article
 publication: 'Preprint'

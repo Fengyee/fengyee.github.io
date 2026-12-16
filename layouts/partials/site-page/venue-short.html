@@ -1,0 +1,6 @@
+{{/* Short venue label for publication pages and the publication list: `venue_label`, else `home_label`, else `publication_short`, else `publication`, as plain text without a leading "In ". Input: publication page. */}}
+{{ $v := .Params.venue_label | default .Params.home_label | default .Params.publication_short | default .Params.publication | default "" }}
+{{ $v = $v | markdownify | plainify | htmlUnescape | strings.TrimSpace }}
+{{ $v = replaceRE `^(In|in)\s+` "" $v }}
+{{ $v = strings.TrimSuffix "." $v }}
+{{ return $v }}

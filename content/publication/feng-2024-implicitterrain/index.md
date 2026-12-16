@@ -6,6 +6,7 @@ authors:
 - Leila De Floriani
 date: '2024-06-18'
 publishDate: '2024-06-18'
+venue_label: 'CVPR 2024 Workshop (INRV) · Oral'
 publication_types:
 - paper-conference
 publication: '*Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern

@@ -1,0 +1,18 @@
+{{/* Full-width featured figure with a 2x source. Inputs: dict "page" "width". Renders nothing without a featured image or when image.preview_only is set. */}}
+{{ $page := .page }}
+{{ $w := .width | default 960 }}
+{{ $img := partial "functions/get_featured_image.html" $page }}
+{{ if and $img (not $page.Params.image.preview_only) }}
+  {{ $gif := eq $img.MediaType.SubType "gif" }}
+  {{ $one := $img }}{{ $two := $img }}
+  {{ if not $gif }}
+    {{ $w1 := cond (gt $img.Width $w) $w $img.Width }}
+    {{ $w2 := cond (gt $img.Width (mul $w 2)) (mul $w 2) $img.Width }}
+    {{ $one = $img.Resize (printf "%dx webp q88" $w1) }}
+    {{ $two = $img.Resize (printf "%dx webp q85" $w2) }}
+  {{ end }}
+  <figure class="sp-figure">
+    <img src="{{ $one.RelPermalink }}" srcset="{{ $one.RelPermalink }} 1x, {{ $two.RelPermalink }} 2x" width="{{ $one.Width }}" height="{{ $one.Height }}" alt="{{ with $page.Params.image.alt_text }}{{ . }}{{ else }}{{ $page.Title }}{{ end }}">
+    {{ with $page.Params.image.caption }}<figcaption>{{ . | markdownify | emojify }}</figcaption>{{ end }}
+  </figure>
+{{ end }}

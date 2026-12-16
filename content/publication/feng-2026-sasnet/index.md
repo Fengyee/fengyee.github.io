@@ -47,14 +47,3 @@ SIRENs are powerful implicit neural representations, but they are highly sensiti
 
 A collaboration between the **University of Maryland** and **IMPA**, with Haoan Feng, Diana Aldana, Tiago Novello, and Leila De Floriani.
 {{% /callout %}}
-
-## Cite
-
-```bibtex
-@inproceedings{feng2026sasnet,
-  title     = {SASNet: Spatially-Adaptive Sinusoidal Networks for INRs},
-  author    = {Feng, Haoan and Aldana, Diana and Novello, Tiago and De Floriani, Leila},
-  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
-  year      = {2026}
-}
-```

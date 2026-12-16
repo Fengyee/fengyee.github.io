@@ -11,22 +11,14 @@ design:
 
 # Page sections
 sections:
-  - block: resume-experience
+  # Work, education, skills & hobbies and awards, all read from content/authors/Haoan Feng/_index.md.
+  - block: experience-page
     content:
+      title: Experience
       username: Haoan Feng
     design:
       # Hugo date format
-      date_format: 'January 2006'
-      # Education or Experience section first?
-      is_education_first: false
-  - block: resume-skills
-    content:
-      title: Skills & Hobbies
-      username: Haoan Feng
-    design:
-      show_skill_percentage: false
-  - block: resume-awards
-    content:
-      title: Awards
-      username: Haoan Feng
+      date_format: 'Jan 2006'
+      spacing:
+        padding: ['0', '0', '0', '0']
 ---

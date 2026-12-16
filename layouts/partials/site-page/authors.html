@@ -1,0 +1,3 @@
+{{/* Author line with the site owner in bold. Input: page. */}}
+{{ $owner := "" }}{{ with site.GetPage "/authors/Haoan Feng" }}{{ $owner = .Title }}{{ end }}
+{{- range $i, $a := .Params.authors -}}{{ if $i }}, {{ end }}{{ if eq $a $owner }}<strong>{{ $a }}</strong>{{ else }}{{ $a }}{{ end }}{{- end -}}

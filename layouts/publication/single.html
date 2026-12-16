@@ -1,0 +1,57 @@
+{{/* Publication page in the homepage's design: venue pill, title, authors, link buttons, figure, summary, abstract, body, BibTeX, related talks. */}}
+{{ define "main" }}
+{{ $slug := .File.ContentBaseName }}
+{{ $venue := partial "site-page/venue-short.html" . }}
+<div class="site-page">
+  <article class="sp-wrap sp-paper">
+    <header class="sp-head">
+      <p class="sp-kicker">
+        {{ with $venue }}<span class="sp-pill">{{ . }}</span>{{ end }}
+        {{ if not .Params.hide_date }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "January 2006" }}</time>{{ end }}
+      </p>
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.authors }}<p class="sp-authors">{{ partial "site-page/authors.html" $ }}</p>{{ end }}
+      {{ $short := partial "site-page/venue-short.html" . }}{{ with .Params.publication }}{{ if not (strings.Contains (lower $short) (. | markdownify | plainify | strings.TrimSpace | lower)) }}<p class="sp-venue">{{ . | markdownify }}</p>{{ end }}{{ end }}
+      {{ partial "site-page/links.html" . }}
+    </header>
+
+    {{ partial "site-page/figure.html" (dict "page" . "width" 960) }}
+
+    {{ with .Params.summary }}<p class="sp-lead">{{ . | markdownify }}</p>{{ end }}
+
+    {{ with .Params.abstract }}
+    <section class="sp-section">
+      <h2>Abstract</h2>
+      <div class="sp-abstract">{{ . | markdownify }}</div>
+    </section>
+    {{ end }}
+
+    {{ with .Content }}
+    <div class="sp-body prose prose-slate">{{ . }}</div>
+    {{ end }}
+
+    {{ with .Resources.GetMatch "cite.bib" }}
+    <section class="sp-section" id="cite">
+      <div class="sp-section-head"><h2>Cite</h2><button type="button" class="sp-copy" data-copy-target="bibtex-{{ $slug }}">Copy BibTeX</button></div>
+      <pre class="sp-bib" id="bibtex-{{ $slug }}"><code>{{ .Content | strings.TrimSpace }}</code></pre>
+    </section>
+    {{ end }}
+
+    {{ $talks := slice }}
+    {{ range where site.RegularPages "Type" "event" }}
+      {{ if or (strings.Contains .RawContent (printf "publication/%s/" $slug)) (strings.Contains .RawContent (printf "publication/%s)" $slug)) (in (.Params.papers | default slice) $slug) }}{{ $talks = $talks | append . }}{{ end }}
+    {{ end }}
+    {{ with $talks }}
+    <section class="sp-section">
+      <h2>Talks</h2>
+      <ul class="sp-related">
+        {{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.event_short }}<span>{{ . }}</span>{{ end }}</li>{{ end }}
+      </ul>
+    </section>
+    {{ end }}
+
+    <footer class="sp-foot"><a href="{{ "publication/" | relURL }}">← All publications</a></footer>
+  </article>
+</div>
+{{ partial "site-page/copy-script.html" . }}
+{{ end }}
