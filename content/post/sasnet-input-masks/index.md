@@ -106,7 +106,7 @@ The roofline stays put. What changes is how the network responds when a mask let
 
 **References**
 
-My follow-up study, *Understanding and Computing Spatial Frequency Masks in SASNet*, reports the calibration (Table 1), reconstruction scores (Table 2), GPU timings (Table 3) and width-128 replay results (Table 4).
+My follow-up study, [*Understanding and Computing Spatial Frequency Masks in SASNet*](https://arxiv.org/abs/2612.25056), reports the calibration (Table 1), reconstruction scores (Table 2), GPU timings (Table 3) and width-128 replay results (Table 4).
 
 **Original SASNet** · [Feng et al., CVPR 2026](https://fengyee.github.io/SASNet_inr/) · [Model code](https://github.com/Fengyee/SASNet_inr)
 
