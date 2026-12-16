@@ -25,8 +25,7 @@
       <ul class="sp-items">
         {{ range .Pages }}
         {{ $p := . }}
-        {{ $img := partial "academic-home/paper-image.html" (dict "page" . "width" 320) }}
-        {{ if not $img }}{{ with (.Resources.ByType "image").GetMatch "*.{png,jpg,jpeg,webp}" }}{{ $img = .Resize "320x webp q85" }}{{ end }}{{ end }}
+        {{ $img := partial "site-page/thumb.html" (dict "page" . "w" 168 "h" 105) }}
         <li class="sp-item" data-tags="{{ range .Params.tags }}{{ . | urlize }} {{ end }}">
           <a class="sp-thumb" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">{{ with $img }}<img src="{{ .RelPermalink }}" alt="" loading="lazy" width="{{ .Width }}" height="{{ .Height }}">{{ end }}</a>
           <div>

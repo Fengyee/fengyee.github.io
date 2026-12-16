@@ -1,0 +1,12 @@
+{{/* Crisp list thumbnail: the featured image (not home_image, whose banner shapes crop badly) cropped to the box's ratio at 3x, never upscaled. Inputs: dict "page" "w" "h" (CSS box size). Returns a resource or false. */}}
+{{ $page := .page }}{{ $bw := .w }}{{ $bh := .h }}
+{{ $img := partial "functions/get_featured_image.html" $page }}
+{{ if not $img }}{{ $img = ($page.Resources.ByType "image").GetMatch "*.{png,jpg,jpeg,webp}" }}{{ end }}
+{{ $out := false }}
+{{ with $img }}
+  {{ $tw := mul $bw 3 }}{{ $th := mul $bh 3 }}
+  {{ $s := math.Min 1.0 (div (float .Width) $tw) (div (float .Height) $th) }}
+  {{ $fw := int (math.Round (mul $tw $s)) }}{{ $fh := int (math.Round (mul $th $s)) }}
+  {{ $out = .Fill (printf "%dx%d webp q86 Center" $fw $fh) }}
+{{ end }}
+{{ return $out }}
