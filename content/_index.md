@@ -59,7 +59,7 @@ sections:
         - feng-2026-geometry-guided-camera-motion
       news:
         - date: Dec. 2026
-          text: 'The journal extension of our SIGSPATIAL 2026 [amortized terrain paper](/publication/feng-2026-amortized-terrain/), [Amortized Two-Level Implicit Neural Representations for Terrain Storage and Analysis](/publication/feng-2026-two-level-terrain-inr/), is under review at **ACM TSAS** and will be available on arXiv soon.'
+          text: 'The journal extension of our SIGSPATIAL 2026 [amortized terrain paper](/publication/feng-2026-amortized-terrain/), [Amortized Two-Level Implicit Neural Representations for Terrain Storage and Analysis](/publication/feng-2026-two-level-terrain-inr/), is under review at **ACM TSAS** and is now available on [arXiv](https://arxiv.org/abs/2612.20351).'
         - date: Nov. 2026
           text: 'New preprint [FFGaussType: Feed-Forward Conversion of Glyph and SVG Geometry into Compact Gaussian Assets](/publication/feng-2026-ffgausstype/), from my 2026 internship at [Dolby Laboratories – Advanced Technology Group (ATG)](https://www.dolby.com/). It brings text and icons into volumetric videos built on 4D Gaussians: one 9.1 ms forward pass turns a glyph or SVG outline into a relightable Gaussian asset. Paper on [arXiv](https://arxiv.org/abs/2611.26431), videos on the [project page](https://fengyee.github.io/FFGaussType/).'
         - date: Nov. 2026
