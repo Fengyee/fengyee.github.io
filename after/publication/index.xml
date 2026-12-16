@@ -106,7 +106,7 @@
 &lt;/span&gt;
   &lt;span class=&#34;dark:text-neutral-300&#34;&gt;&lt;p&gt;&lt;strong&gt;Published as a poster paper at 
 &lt;/strong&gt;, Riverside, CA, November 3–6, 2026.&lt;/p&gt;
-&lt;p&gt;A controlled benchmark of amortized neural representations on high-resolution (1 m/pixel) terrain elevation data, and &lt;strong&gt;HUVR+SIREN&lt;/strong&gt; — a hypernetwork with a smooth, analytically differentiable decoder that attains the best height and derivative fidelity with no extra per-tile storage. Part of our ongoing work on neural terrain representations, alongside 
+&lt;p&gt;Part of our ongoing work on neural terrain representations, alongside 
  and ImplicitTerrainV2.&lt;/p&gt;
 &lt;/span&gt;
 &lt;/div&gt;
