@@ -1,0 +1,67 @@
+{{/* Experience page in the homepage's design: work, education, skills & hobbies, awards, from the author page. Replaces the stock resume-experience, resume-skills and resume-awards blocks on content/experience.md. */}}
+{{ $block := .wcBlock }}
+{{ $person_page := site.GetPage (printf "/authors/%s" ($block.content.username | default "admin")) }}
+{{ if not $person_page }}{{ errorf "experience-page: no author page for %q" $block.content.username }}{{ end }}
+{{ $p := $person_page.Params }}
+{{ $fmt := $block.design.date_format | default "Jan 2006" }}
+<div class="site-page sp-cv">
+  <div class="sp-wrap">
+    <header class="sp-list-head">
+      <h1>{{ $block.content.title | default "Experience" }}</h1>
+      {{ with $block.content.text }}<p class="sp-intro">{{ . | markdownify }}</p>{{ end }}
+    </header>
+
+    {{ range $sec := slice (dict "title" "Experience" "items" $p.work "kind" "work") (dict "title" "Education" "items" $p.education "kind" "edu") }}
+    {{ with $sec.items }}
+    <section class="sp-cv-section">
+      <h2>{{ $sec.title }}</h2>
+      <ol class="sp-timeline">
+        {{ range . }}
+        <li class="sp-entry">
+          <p class="sp-when">{{ with .date_start }}{{ (time .) | time.Format $fmt }} – {{ end }}{{ with .date_end }}{{ (time .) | time.Format $fmt }}{{ else }}Present{{ end }}</p>
+          <div>
+            <h3>{{ if eq $sec.kind "work" }}{{ .position }}{{ else }}{{ .area }}{{ end }}</h3>
+            <p class="sp-org">{{ if eq $sec.kind "work" }}{{ .company_name }}{{ else }}{{ .institution }}{{ end }}</p>
+            {{ with .summary }}<div class="sp-entry-body">{{ . | $person_page.RenderString }}</div>{{ end }}
+            {{ with .button }}<a class="sp-entry-link" href="{{ .url }}" target="_blank" rel="noopener">{{ .text }}</a>{{ end }}
+          </div>
+        </li>
+        {{ end }}
+      </ol>
+    </section>
+    {{ end }}
+    {{ end }}
+
+    {{ with $p.skills }}
+    <section class="sp-cv-section">
+      <h2>Skills &amp; hobbies</h2>
+      <div class="sp-skill-groups">
+        {{ range . }}
+        <div class="sp-skill-group">
+          <h3>{{ .name | markdownify }}</h3>
+          <ul>
+            {{ range .items }}
+            <li>
+              {{ with .icon }}<span class="sp-skill-icon" aria-hidden="true">{{ partial "functions/get_icon" (dict "name" . "attributes" "style=\"height: 1em;\"") }}</span>{{ end }}
+              <span><b>{{ .name | markdownify }}</b>{{ with .description }}<span class="sp-skill-desc">{{ . | $person_page.RenderString }}</span>{{ end }}</span>
+            </li>
+            {{ end }}
+          </ul>
+        </div>
+        {{ end }}
+      </div>
+    </section>
+    {{ end }}
+
+    {{ with $p.awards }}
+    <section class="sp-cv-section">
+      <h2>Awards</h2>
+      <ul class="sp-awards">
+        {{ range sort . "date" "desc" }}
+        <li><span class="sp-when">{{ with .date }}{{ (time .) | time.Format "2006" }}{{ end }}</span><span><b>{{ .title | markdownify }}</b><span class="sp-org">{{ .awarder | markdownify }}</span>{{ with .summary }}<span class="sp-skill-desc">{{ . | $person_page.RenderString }}</span>{{ end }}</span></li>
+        {{ end }}
+      </ul>
+    </section>
+    {{ end }}
+  </div>
+</div>

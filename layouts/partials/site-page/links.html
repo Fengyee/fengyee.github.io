@@ -1,0 +1,6 @@
+{{/* Paper/talk resource links as pill buttons; the first link is the primary one. The Cite link jumps to the BibTeX block on the page. Input: page. */}}
+{{ $links := partial "page_links.html" (dict "page" . "is_list" 0) | strings.TrimSpace }}
+{{ with .Resources.GetMatch "cite.bib" }}
+  {{ $links = strings.Replace $links (printf `href="%s" target="_blank" data-filename="%s"` .RelPermalink .RelPermalink) `href="#cite"` }}
+{{ end }}
+{{ with $links }}<div class="sp-links">{{ . | safeHTML }}</div>{{ end }}

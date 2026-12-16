@@ -10,6 +10,7 @@ highlight_name: true
 
 date: '2024-09-14'
 # publishDate: '2024-09-15'
+venue_label: 'ACM SIGSPATIAL 2024 · Oral · Best Paper Runner-up'
 publication_types:
 - paper-conference
 publication: In *The 32nd ACM International Conference on Advances in Geographic Information Systems (SIGSPATIAL ’24)*. **(Oral Presentation · Best Paper Runner-up)**

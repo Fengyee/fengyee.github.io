@@ -37,5 +37,5 @@ links:
 ---
 
 {{% callout note %}}
-**Under review at *ACM Transactions on Spatial Algorithms and Systems* (TSAS).** This is the journal extension of our ACM SIGSPATIAL 2026 poster paper <a href="/publication/feng-2026-amortized-terrain/">Rethinking Amortized Neural Representations for High-Resolution Terrain Elevation Data</a>.
+This is the journal extension of our ACM SIGSPATIAL 2026 poster paper <a href="/publication/feng-2026-amortized-terrain/">Rethinking Amortized Neural Representations for High-Resolution Terrain Elevation Data</a>.
 {{% /callout %}}

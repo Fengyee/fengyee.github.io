@@ -1,0 +1,43 @@
+{{/* Talk page in the homepage's design: event pill, title, date and place, link buttons, photo, body, related papers. */}}
+{{ define "main" }}
+{{ $raw := .RawContent }}
+<div class="site-page">
+  <article class="sp-wrap sp-paper">
+    <header class="sp-head">
+      <p class="sp-kicker">
+        {{ $ev := .Params.event_short | default .Params.event }}
+        {{ with $ev }}<span class="sp-pill">{{ . | markdownify | plainify | htmlUnescape }}</span>{{ end }}
+        <span>{{ partial "functions/get_event_dates" . }}</span>
+      </p>
+      <h1>{{ .Title }}</h1>
+      <p class="sp-venue">
+        {{ with .Params.event }}{{ with $.Params.event_url }}<a href="{{ . }}" target="_blank" rel="noopener">{{ end }}{{ . | markdownify }}{{ if $.Params.event_url }}</a>{{ end }}{{ end }}
+        {{ with .Params.location }}<br>{{ . | markdownify }}{{ end }}
+      </p>
+      {{ partial "site-page/links.html" . }}
+    </header>
+
+    {{ partial "site-page/figure.html" (dict "page" . "width" 960) }}
+
+    {{ with .Content }}
+    <div class="sp-body prose prose-slate">{{ . }}</div>
+    {{ end }}
+
+    {{ $papers := slice }}
+    {{ range where site.RegularPages "Type" "publication" }}
+      {{ $s := .File.ContentBaseName }}
+      {{ if or (strings.Contains $raw (printf "publication/%s/" $s)) (strings.Contains $raw (printf "publication/%s)" $s)) }}{{ $papers = $papers | append . }}{{ end }}
+    {{ end }}
+    {{ with $papers }}
+    <section class="sp-section">
+      <h2>Paper</h2>
+      <ul class="sp-related">
+        {{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a><span>{{ partial "site-page/venue-short.html" . }}</span></li>{{ end }}
+      </ul>
+    </section>
+    {{ end }}
+
+    <footer class="sp-foot"><a href="{{ "event/" | relURL }}">← All talks</a></footer>
+  </article>
+</div>
+{{ end }}

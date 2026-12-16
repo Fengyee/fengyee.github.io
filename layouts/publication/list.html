@@ -1,0 +1,61 @@
+{{/* Publication list: grouped by year, each with a thumbnail, title, authors and venue; topic chips filter by tag. */}}
+{{ define "main" }}
+{{ $pubs := .Pages.ByDate.Reverse }}
+{{ $counts := dict }}
+{{ range $pubs }}{{ range .Params.tags }}{{ $counts = merge $counts (dict . (add (index $counts . | default 0) 1)) }}{{ end }}{{ end }}
+{{ $tags := slice }}
+{{ range $k, $v := $counts }}{{ if ge $v 3 }}{{ $tags = $tags | append (dict "name" $k "n" $v) }}{{ end }}{{ end }}
+{{ $tags = first 6 (sort $tags "n" "desc") }}
+<div class="site-page">
+  <div class="sp-wrap sp-list">
+    <header class="sp-list-head">
+      <h1>{{ .Title }}</h1>
+      {{ with .Content }}<div class="sp-intro">{{ . }}</div>{{ end }}
+      {{ with $tags }}
+      <div class="sp-chips" role="group" aria-label="Filter by topic">
+        <button type="button" class="sp-chip is-on" data-tag="">All</button>
+        {{ range . }}<button type="button" class="sp-chip" data-tag="{{ .name | urlize }}">{{ .name }}</button>{{ end }}
+      </div>
+      {{ end }}
+    </header>
+
+    {{ range $pubs.GroupByDate "2006" }}
+    <section class="sp-year" data-year="{{ .Key }}">
+      <h2>{{ .Key }}</h2>
+      <ul class="sp-items">
+        {{ range .Pages }}
+        {{ $p := . }}
+        {{ $img := partial "academic-home/paper-image.html" (dict "page" . "width" 320) }}
+        {{ if not $img }}{{ with (.Resources.ByType "image").GetMatch "*.{png,jpg,jpeg,webp}" }}{{ $img = .Resize "320x webp q85" }}{{ end }}{{ end }}
+        <li class="sp-item" data-tags="{{ range .Params.tags }}{{ . | urlize }} {{ end }}">
+          <a class="sp-thumb" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">{{ with $img }}<img src="{{ .RelPermalink }}" alt="" loading="lazy" width="{{ .Width }}" height="{{ .Height }}">{{ end }}</a>
+          <div>
+            <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+            {{ with .Params.authors }}<p class="sp-authors">{{ partial "site-page/authors.html" $p }}</p>{{ end }}
+            <p class="sp-item-venue">{{ partial "site-page/venue-short.html" . }}</p>
+          </div>
+        </li>
+        {{ end }}
+      </ul>
+    </section>
+    {{ end }}
+  </div>
+</div>
+<script>
+(function () {
+  var chips = document.querySelectorAll('.sp-chip');
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      var t = c.dataset.tag;
+      chips.forEach(function (x) { x.classList.toggle('is-on', x === c); x.setAttribute('aria-pressed', x === c); });
+      document.querySelectorAll('.sp-item').forEach(function (it) {
+        it.hidden = t && (' ' + it.dataset.tags).indexOf(' ' + t + ' ') < 0;
+      });
+      document.querySelectorAll('.sp-year').forEach(function (y) {
+        y.hidden = !y.querySelector('.sp-item:not([hidden])');
+      });
+    });
+  });
+})();
+</script>
+{{ end }}

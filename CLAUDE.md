@@ -35,6 +35,7 @@ No test suite exists. Verification is a clean `hugo` build with no warnings, fol
 All site content lives in `content/` as Markdown with YAML front matter:
 
 - `content/_index.md` — Homepage config for the custom `academic-home` block (`layouts/partials/blox/academic-home.html`): `seo.title`, `tagline`, `status`, `hero` (`feature` plays that paper's `home_video`; `caption`), `highlights`, `selected` papers (first = wide feature card, next 4 = 2x2 grid, rest = compact rows), `outside_projects`, `life` (image/alt/text card next to them), `cv` (also drives the stable `/cv/` redirect, `layouts/cv/single.html`), and `news` (homepage shows the first `news_count`; `content/news.md` is the full archive).
+- `venue_label` (optional) in a publication's front matter is the short venue shown on its own page and in the publication list; without it they use `home_label`, then `publication_short`, then `publication`.
 - Per-paper homepage card fields: `home_label`, `home_summary`, `home_image`, `home_video`, `home_poster` in a publication's front matter, with the files in its bundle. Without `home_image` the card falls back to `featured.*`; without `home_summary` it uses the first sentence of `summary`. Talk rows use each event's `event_short` and featured image.
 - `content/authors/Haoan Feng/_index.md` — The primary author profile: bio, social links, education, work, awards, skills. This is the main biographical data store.
 - `content/publication/<slug>/index.md` — One directory per paper; front matter drives the publication card (title, authors, date, abstract, tags, links, `featured`).
@@ -57,7 +58,8 @@ All Hugo config is in `config/_default/`:
 ### Overrides
 
 - `layouts/partials/` — Custom partial templates that override Hugo Blox defaults (hooks and views subdirectories).
-- `layouts/shortcodes/callout.html` and `layouts/partials/blox/resume-experience.html` override the theme so links inside callouts and experience summaries survive (the theme's `markdownify` / landing-page `RenderString` drop link render-hook output). The homepage renders Markdown with links via the author page's `RenderString` for the same reason.
+- Inner pages share the homepage's design tokens (`.site-page` in `assets/css/custom.css`): `layouts/publication/single.html` and `list.html` (venue pill, link pills, figure, summary, abstract, BibTeX from the bundle's `cite.bib`, talks that link to the paper; list grouped by year with topic chips), `layouts/event/single.html` and `list.html`, and the `experience-page` block (`layouts/partials/blox/experience-page.html`) used by `content/experience.md`. Shared pieces are in `layouts/partials/site-page/`. A talk and a paper are linked when the talk's body links to `publication/<slug>/`.
+- `layouts/shortcodes/callout.html` overrides the theme so links inside callouts survive (the theme's `markdownify` / landing-page `RenderString` drop link render-hook output). The homepage and the experience page render Markdown with links via the author page's `RenderString` for the same reason.
 - Stock-theme trims: `layouts/partials/site_footer.html` (no Hugo Blox promo line), `data/page_sharer.yaml` (LinkedIn / X / Email share buttons only), `cascade` in `config/_default/hugo.yaml` (no reading time or Backlinks sidebar; `layouts/partials/components/backlinks.html` makes `backlinks: false` work).
 - `assets/css/` — Custom CSS overrides (Tailwind-compatible).
 - `assets/media/` — Profile images, icons, and other pipeline-processed media.

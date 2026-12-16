@@ -1,0 +1,24 @@
+{{/* Talks list: newest first, each with a photo, event label, title and dates. */}}
+{{ define "main" }}
+<div class="site-page">
+  <div class="sp-wrap sp-list">
+    <header class="sp-list-head">
+      <h1>{{ .Title }}</h1>
+      {{ with .Content }}<div class="sp-intro">{{ . }}</div>{{ end }}
+    </header>
+    <ul class="sp-talks">
+      {{ range .Pages.ByDate.Reverse }}
+      {{ $img := partial "academic-home/paper-image.html" (dict "page" . "width" 640) }}
+      <li class="sp-talk">
+        <a class="sp-talk-media" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">{{ with $img }}<img src="{{ .RelPermalink }}" alt="" loading="lazy" width="{{ .Width }}" height="{{ .Height }}">{{ end }}</a>
+        <div class="sp-talk-body">
+          {{ with .Params.event_short | default .Params.event }}<p class="sp-item-venue">{{ . | markdownify | plainify | htmlUnescape }}</p>{{ end }}
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+          <p class="sp-date">{{ partial "functions/get_event_dates" . }}</p>
+        </div>
+      </li>
+      {{ end }}
+    </ul>
+  </div>
+</div>
+{{ end }}

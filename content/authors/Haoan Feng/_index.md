@@ -107,7 +107,6 @@ work:
 
       Manager: Dr. Guan-Ming Su
 
-      Responsibilities include:
       - Developed a geometry-guided framework to augment Video Large Language Models (VideoLLMs) with cinematographic camera motion understanding, resulting in a first-author publication accepted at CVPR 2026 Workshop PVUW.
       - Curated and labeled a camera-motion benchmark from UE5-rendered video (CameraMotionDataset / CameraMotionVQA, 12,274 segments) with ground-truth camera metadata, and designed probing experiments to evaluate spatial retention in vision encoders via Q-former.
       - Proposed a plug-and-play strategy that injects camera motion, framing, and spatial descriptors into VideoLLMs, improving reasoning for video captioning, VQA, and stylistic plagiarism detection.
@@ -116,7 +115,6 @@ work:
     date_start: 2020-06-01
     date_end: 2020-12-31
     summary: |2-
-      Responsibilities include:
       - Implemented LaTeX file compilation, encoding, and distribution features in the Moodle course management system as part of a copyright protection scheme.
       - Developed web app user interfaces and system plugins for diverse applications using PHP and MySQL.
       - Technical support for Moodle users, including troubleshooting and resolving software issues.
