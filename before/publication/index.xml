@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Publications | Haoan Feng</title>
+    <link>https://example.com/publication/</link>
+      <atom:link href="https://example.com/publication/index.xml" rel="self" type="application/rss+xml" />
+    <description>Publications</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language>
+    <image>
+      <url>https://example.com/media/sharing.jpg</url>
+      <title>Publications</title>
+      <link>https://example.com/publication/</link>
+    </image>
+    
+    <item>
+      <title>Amortized Two-Level Implicit Neural Representations for Terrain Storage and Analysis</title>
+      <link>https://example.com/publication/feng-2026-two-level-terrain-inr/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://example.com/publication/feng-2026-two-level-terrain-inr/</guid>
+      <description>&lt;div class=&#34;flex px-4 py-3 mb-6 rounded-md bg-primary-100 dark:bg-primary-900&#34;&gt;
+&lt;span class=&#34;pr-3 pt-1 text-primary-600 dark:text-primary-300&#34;&gt;
+  &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m11.25 11.25l.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9-3.75h.008v.008H12z&#34;/&gt;&lt;/svg&gt;
+&lt;/span&gt;
+  &lt;span class=&#34;dark:text-neutral-300&#34;&gt;&lt;strong&gt;Under review at &lt;em&gt;ACM Transactions on Spatial Algorithms and Systems&lt;/em&gt; (TSAS).&lt;/strong&gt; This is the journal extension of our ACM SIGSPATIAL 2026 poster paper &lt;a href=&#34;../publication/feng-2026-amortized-terrain/&#34;&gt;Rethinking Amortized Neural Representations for High-Resolution Terrain Elevation Data&lt;/a&gt;.&lt;/span&gt;
+&lt;/div&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>FFGaussType: Feed-Forward Conversion of Glyph and SVG Geometry into Compact Gaussian Assets</title>
+      <link>https://example.com/publication/feng-2026-ffgausstype/</link>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://example.com/publication/feng-2026-ffgausstype/</guid>
+      <description>&lt;div class=&#34;flex px-4 py-3 mb-6 rounded-md bg-primary-100 dark:bg-primary-900&#34;&gt;
+&lt;span class=&#34;pr-3 pt-1 text-primary-600 dark:text-primary-300&#34;&gt;
+  &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m11.25 11.25l.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9-3.75h.008v.008H12z&#34;/&gt;&lt;/svg&gt;
+&lt;/span&gt;
+  &lt;span class=&#34;dark:text-neutral-300&#34;&gt;Developed during my 2026 summer internship at Dolby Laboratories – Advanced Technology Group (ATG). Paper on 
+; videos and results on the 
+.&lt;/span&gt;
+&lt;/div&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>A Topology-Guided GeoAI Agentic Framework for Urban Flood Screening</title>
+      <link>https://example.com/publication/tao-2026-topology-guided-geoai/</link>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://example.com/publication/tao-2026-topology-guided-geoai/</guid>
+      <description>&lt;div class=&#34;flex px-4 py-3 mb-6 rounded-md bg-primary-100 dark:bg-primary-900&#34;&gt;
+&lt;span class=&#34;pr-3 pt-1 text-primary-600 dark:text-primary-300&#34;&gt;
+  &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m11.25 11.25l.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9-3.75h.008v.008H12z&#34;/&gt;&lt;/svg&gt;
+&lt;/span&gt;
+  &lt;span class=&#34;dark:text-neutral-300&#34;&gt;&lt;p&gt;&lt;strong&gt;Accepted at OASIS 2026&lt;/strong&gt;, the ACM SIGSPATIAL Student Challenge on Open Agents with Spatial Intelligence for Social Good. Our team is a &lt;strong&gt;top-10 finalist&lt;/strong&gt; and was selected for an &lt;strong&gt;on-site presentation and demo&lt;/strong&gt; in Riverside, CA, on November 3, 2026.&lt;/p&gt;
+&lt;p&gt;Xin Xu, Yutian Tao, and Haoan Feng participated in the challenge together in Riverside. Our team received a &lt;strong&gt;Google DeepMind Student Travel Grant&lt;/strong&gt; to support participation.&lt;/p&gt;
+&lt;/span&gt;
+&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&#34;../uploads/sigspatial-2026/oasis.jpg&#34;
+    alt=&#34;Group photo at the OASIS Student Challenge finalist presentations in Riverside.&#34;&gt;
+&lt;/figure&gt;
+
+&lt;figure&gt;&lt;a href=&#34;figure-1.png&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;img src=&#34;../publication/tao-2026-topology-guided-geoai/figure-1.png&#34;
+    alt=&#34;Five-stage workflow showing data acquisition, topological analysis, ranking and validation, recommendation and reflection, and interactive outputs. Purple arrows mark three human-in-the-loop checkpoints.&#34;&gt;&lt;/a&gt;&lt;figcaption&gt;
+      &lt;p&gt;Figure 1. Workflow of the framework with intermediate results. Deterministic stages retrieve and align data, extract and rank Morse basins, and compare them with D8 routing and with re-ranking under alternative weights. Separate language-model calls select the persistence threshold, draft the recommendation, review it against the recorded evidence, and answer later user questions. Purple arrows mark the three human-in-the-loop (HITL) checkpoints.&lt;/p&gt;
+    &lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;The framework starts from a place name or boundary, retrieves public geospatial layers, extracts terrain basins using discrete Morse theory, and ranks them for preliminary flood screening. Language-model calls select a persistence threshold, draft recommendations, and review them against the computed evidence. Three human checkpoints allow users to revise the threshold, ranking weights, or recommendation.&lt;/p&gt;
+&lt;p&gt;The evaluation covers five study areas. In College Park, persistence-based simplification reduced 278 raw terrain minima to 70 candidate basins; 77% of the retained basin minima also coincided with D8 sinks. Agreement ranged from 61% to 83% in the four additional areas. The highest-priority College Park basin remained first under all four tested weighting schemes. These are checks of consistency and ranking sensitivity, rather than validation against observed flood events; the scores support preliminary screening and are not calibrated flood probabilities.&lt;/p&gt;
+&lt;p&gt;The 
+, posted October 22, 2026. The OASIS 2026 paper has the ACM DOI 
+.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>ImplicitTerrainV2: Wavelet-Guided Spatially Adaptive Neural Terrain Representation</title>
+      <link>https://example.com/publication/feng-2026-implicitterrain-v2/</link>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://example.com/publication/feng-2026-implicitterrain-v2/</guid>
+      <description>&lt;div class=&#34;flex px-4 py-3 mb-6 rounded-md bg-primary-100 dark:bg-primary-900&#34;&gt;
+&lt;span class=&#34;pr-3 pt-1 text-primary-600 dark:text-primary-300&#34;&gt;
+  &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m11.25 11.25l.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9-3.75h.008v.008H12z&#34;/&gt;&lt;/svg&gt;
+&lt;/span&gt;
+  &lt;span class=&#34;dark:text-neutral-300&#34;&gt;&lt;p&gt;&lt;strong&gt;Published as a full (research track) paper at 
+&lt;/strong&gt;, Riverside, CA, November 3–6, 2026.&lt;/p&gt;
+&lt;p&gt;A follow-up to 
+ (CVPR 2024 INRV Workshop), advancing terrain INRs toward a compact, efficient neural terrain data format with wavelet-guided spatial adaptivity, derivative-aware supervision, and post-training compression.&lt;/p&gt;
+&lt;/span&gt;
+&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&#34;../uploads/sigspatial-2026/oral.jpg&#34;
+    alt=&#34;Haoan Feng presenting ImplicitTerrainV2 at the podium in Riverside.&#34;&gt;
+&lt;/figure&gt;
+
+</description>
+    </item>
+    
+    <item>
+      <title>Rethinking Amortized Neural Representations for High-Resolution Terrain Elevation Data</title>
+      <link>https://example.com/publication/feng-2026-amortized-terrain/</link>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://example.com/publication/feng-2026-amortized-terrain/</guid>
+      <description>&lt;div class=&#34;flex px-4 py-3 mb-6 rounded-md bg-primary-100 dark:bg-primary-900&#34;&gt;
+&lt;span class=&#34;pr-3 pt-1 text-primary-600 dark:text-primary-300&#34;&gt;
+  &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m11.25 11.25l.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9-3.75h.008v.008H12z&#34;/&gt;&lt;/svg&gt;
+&lt;/span&gt;
+  &lt;span class=&#34;dark:text-neutral-300&#34;&gt;&lt;p&gt;&lt;strong&gt;Published as a poster paper at 
+&lt;/strong&gt;, Riverside, CA, November 3–6, 2026.&lt;/p&gt;
+&lt;p&gt;A controlled benchmark of amortized neural representations on high-resolution (1 m/pixel) terrain elevation data, and &lt;strong&gt;HUVR+SIREN&lt;/strong&gt; — a hypernetwork with a smooth, analytically differentiable decoder that attains the best height and derivative fidelity with no extra per-tile storage. Part of our ongoing work on neural terrain representations, alongside 
+ and ImplicitTerrainV2.&lt;/p&gt;
+&lt;/span&gt;
+&lt;/div&gt;
+&lt;figure&gt;&lt;img src=&#34;../uploads/sigspatial-2026/poster.jpg&#34;
+    alt=&#34;Haoan Feng discussing the terrain decoder with a visitor at the poster session.&#34;&gt;
+&lt;/figure&gt;
+
+</description>
+    </item>
+    
+    <item>
+      <title>SASNet: Spatially-Adaptive Sinusoidal Networks for INRs</title>
+      <link>https://example.com/publication/feng-2026-sasnet/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://example.com/publication/feng-2026-sasnet/</guid>
+      <description>&lt;div class=&#34;flex px-4 py-3 mb-6 rounded-md bg-primary-100 dark:bg-primary-900&#34;&gt;
+&lt;span class=&#34;pr-3 pt-1 text-primary-600 dark:text-primary-300&#34;&gt;
+  &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m11.25 11.25l.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9-3.75h.008v.008H12z&#34;/&gt;&lt;/svg&gt;
+&lt;/span&gt;
+  &lt;span class=&#34;dark:text-neutral-300&#34;&gt;&lt;p&gt;SIRENs are powerful implicit neural representations, but they are highly sensitive to frequency initialization: low frequencies over-smooth fine detail, while high frequencies inject noise into smooth regions. &lt;strong&gt;SASNet&lt;/strong&gt; addresses this with a fixed frequency embedding paired with jointly learned &lt;strong&gt;spatially-adaptive masks&lt;/strong&gt; that localize each sinusoidal neuron&amp;rsquo;s influence across the domain. The result is sharper reconstructions, less noise, and faster convergence across image fitting, 3D volumes, and SDF reconstruction — consistently outperforming INR baselines.&lt;/p&gt;
+&lt;p&gt;A collaboration between the &lt;strong&gt;University of Maryland&lt;/strong&gt; and &lt;strong&gt;IMPA&lt;/strong&gt;, with Haoan Feng, Diana Aldana, Tiago Novello, and Leila De Floriani.&lt;/p&gt;
+&lt;/span&gt;
+&lt;/div&gt;
+&lt;h2 id=&#34;cite&#34;&gt;Cite&lt;/h2&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bibtex&#34; data-lang=&#34;bibtex&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nc&#34;&gt;@inproceedings&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;nl&#34;&gt;feng2026sasnet&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;na&#34;&gt;title&lt;/span&gt;     &lt;span class=&#34;p&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;{SASNet: Spatially-Adaptive Sinusoidal Networks for INRs}&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;na&#34;&gt;author&lt;/span&gt;    &lt;span class=&#34;p&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;{Feng, Haoan and Aldana, Diana and Novello, Tiago and De Floriani, Leila}&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;na&#34;&gt;booktitle&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;na&#34;&gt;year&lt;/span&gt;      &lt;span class=&#34;p&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s&#34;&gt;{2026}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+    </item>
+    
+    <item>
+      <title>A Parallel Scale-Space Method for Critical Features Tracking on Triangulated Irregular Networks</title>
+      <link>https://example.com/publication/feng-2026-tsas-scale-space/</link>
+      <pubDate>Fri, 08 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://example.com/publication/feng-2026-tsas-scale-space/</guid>
+      <description>&lt;div class=&#34;flex px-4 py-3 mb-6 rounded-md bg-primary-100 dark:bg-primary-900&#34;&gt;
+&lt;span class=&#34;pr-3 pt-1 text-primary-600 dark:text-primary-300&#34;&gt;
+  &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m11.25 11.25l.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9-3.75h.008v.008H12z&#34;/&gt;&lt;/svg&gt;
+&lt;/span&gt;
+  &lt;span class=&#34;dark:text-neutral-300&#34;&gt;Published in &lt;strong&gt;ACM Transactions on Spatial Algorithms and Systems (TSAS)&lt;/strong&gt;. This is the extended journal version of our SIGSPATIAL&#39;24 conference paper 
+, with new contributions in scale-aware seam-free sampling (S3), improved TIN smoothing, and a fully parallel GPU implementation of critical point tracking.&lt;/span&gt;
+&lt;/div&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Geometry-Guided Camera Motion Understanding in VideoLLMs</title>
+      <link>https://example.com/publication/feng-2026-geometry-guided-camera-motion/</link>
+      <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://example.com/publication/feng-2026-geometry-guided-camera-motion/</guid>
+      <description>&lt;div class=&#34;flex px-4 py-3 mb-6 rounded-md bg-primary-100 dark:bg-primary-900&#34;&gt;
+&lt;span class=&#34;pr-3 pt-1 text-primary-600 dark:text-primary-300&#34;&gt;
+  &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m11.25 11.25l.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9-3.75h.008v.008H12z&#34;/&gt;&lt;/svg&gt;
+&lt;/span&gt;
+  &lt;span class=&#34;dark:text-neutral-300&#34;&gt;Accepted at &lt;strong&gt;CVPR 2026 Workshop PVUW&lt;/strong&gt;. This work studies how to make VideoLLMs more camera-aware by benchmarking camera motion understanding and injecting geometry-derived motion cues at inference time.&lt;/span&gt;
+&lt;/div&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Adaptive Training of INRs via Pruning and Densification</title>
+      <link>https://example.com/publication/aldana-2024-pruning/</link>
+      <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://example.com/publication/aldana-2024-pruning/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Critical Features Tracking on Triangulated Irregular Networks by a Scale-Space Method</title>
+      <link>https://example.com/publication/feng-2024-critical/</link>
+      <pubDate>Sat, 14 Sep 2024 00:00:00 +0000</pubDate>
+      <guid>https://example.com/publication/feng-2024-critical/</guid>
+      <description>&lt;div class=&#34;flex px-4 py-3 mb-6 rounded-md bg-primary-100 dark:bg-primary-900&#34;&gt;
+&lt;span class=&#34;pr-3 pt-1 text-primary-600 dark:text-primary-300&#34;&gt;
+  &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m11.25 11.25l.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9-3.75h.008v.008H12z&#34;/&gt;&lt;/svg&gt;
+&lt;/span&gt;
+  &lt;span class=&#34;dark:text-neutral-300&#34;&gt;You can find the slides and a 15-minute presentation on the project page 
+.&lt;/span&gt;
+&lt;/div&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>ImplicitTerrain: a Continuous Surface Model for Terrain Data Analysis</title>
+      <link>https://example.com/publication/feng-2024-implicitterrain/</link>
+      <pubDate>Tue, 18 Jun 2024 00:00:00 +0000</pubDate>
+      <guid>https://example.com/publication/feng-2024-implicitterrain/</guid>
+      <description>&lt;div class=&#34;flex px-4 py-3 mb-6 rounded-md bg-primary-100 dark:bg-primary-900&#34;&gt;
+&lt;span class=&#34;pr-3 pt-1 text-primary-600 dark:text-primary-300&#34;&gt;
+  &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m11.25 11.25l.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9-3.75h.008v.008H12z&#34;/&gt;&lt;/svg&gt;
+&lt;/span&gt;
+  &lt;span class=&#34;dark:text-neutral-300&#34;&gt;Please find the project page at 
+.&lt;/span&gt;
+&lt;/div&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Learning Discriminative Feature with CRF for Unsupervised Video Object Segmentation</title>
+      <link>https://example.com/publication/zhen-2020-learning/</link>
+      <pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
+      <guid>https://example.com/publication/zhen-2020-learning/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Linear Structure Vectorization in Large-Scale Landscape Point Cloud (MPhil Thesis)</title>
+      <link>https://example.com/publication/feng-2020-linear/</link>
+      <pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
+      <guid>https://example.com/publication/feng-2020-linear/</guid>
+      <description>&lt;p&gt;Advisor: 
+ at 
+.&lt;/p&gt;
+&lt;div class=&#34;flex px-4 py-3 mb-6 rounded-md bg-primary-100 dark:bg-primary-900&#34;&gt;
+&lt;span class=&#34;pr-3 pt-1 text-primary-600 dark:text-primary-300&#34;&gt;
+  &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m11.25 11.25l.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9-3.75h.008v.008H12z&#34;/&gt;&lt;/svg&gt;
+&lt;/span&gt;
+  &lt;span class=&#34;dark:text-neutral-300&#34;&gt;This page is under construction.&lt;/span&gt;
+&lt;/div&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>
