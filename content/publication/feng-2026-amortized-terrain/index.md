@@ -45,7 +45,7 @@ url_project: 'https://fengyee.github.io/huvr_siren/'
 {{% callout note %}}
 **Published as a poster paper at [ACM SIGSPATIAL 2026](https://sigspatial2026.sigspatial.org/)**, Riverside, CA, November 3–6, 2026.
 
-A controlled benchmark of amortized neural representations on high-resolution (1 m/pixel) terrain elevation data, and **HUVR+SIREN** — a hypernetwork with a smooth, analytically differentiable decoder that attains the best height and derivative fidelity with no extra per-tile storage. Part of our ongoing work on neural terrain representations, alongside [ImplicitTerrain](https://fengyee.github.io/implicit-terrain/) and ImplicitTerrainV2.
+Part of our ongoing work on neural terrain representations, alongside [ImplicitTerrain](https://fengyee.github.io/implicit-terrain/) and ImplicitTerrainV2.
 {{% /callout %}}
 
 {{< figure src="/uploads/sigspatial-2026/poster.jpg" alt="Haoan Feng discussing the terrain decoder with a visitor at the poster session." >}}

@@ -11,7 +11,7 @@
       </p>
       <h1>{{ .Title }}</h1>
       {{ with .Params.authors }}<p class="sp-authors">{{ partial "site-page/authors.html" $ }}</p>{{ end }}
-      {{ with .Params.publication }}<p class="sp-venue">{{ . | markdownify }}</p>{{ end }}
+      {{ $short := partial "site-page/venue-short.html" . }}{{ with .Params.publication }}{{ if not (strings.Contains (lower $short) (. | markdownify | plainify | strings.TrimSpace | lower)) }}<p class="sp-venue">{{ . | markdownify }}</p>{{ end }}{{ end }}
       {{ partial "site-page/links.html" . }}
     </header>
 
@@ -39,7 +39,7 @@
 
     {{ $talks := slice }}
     {{ range where site.RegularPages "Type" "event" }}
-      {{ if or (strings.Contains .RawContent (printf "publication/%s/" $slug)) (strings.Contains .RawContent (printf "publication/%s)" $slug)) }}{{ $talks = $talks | append . }}{{ end }}
+      {{ if or (strings.Contains .RawContent (printf "publication/%s/" $slug)) (strings.Contains .RawContent (printf "publication/%s)" $slug)) (in (.Params.papers | default slice) $slug) }}{{ $talks = $talks | append . }}{{ end }}
     {{ end }}
     {{ with $talks }}
     <section class="sp-section">

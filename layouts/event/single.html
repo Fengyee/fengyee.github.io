@@ -26,7 +26,7 @@
     {{ $papers := slice }}
     {{ range where site.RegularPages "Type" "publication" }}
       {{ $s := .File.ContentBaseName }}
-      {{ if or (strings.Contains $raw (printf "publication/%s/" $s)) (strings.Contains $raw (printf "publication/%s)" $s)) }}{{ $papers = $papers | append . }}{{ end }}
+      {{ if or (strings.Contains $raw (printf "publication/%s/" $s)) (strings.Contains $raw (printf "publication/%s)" $s)) (in ($.Params.papers | default slice) $s) }}{{ $papers = $papers | append . }}{{ end }}
     {{ end }}
     {{ with $papers }}
     <section class="sp-section">
