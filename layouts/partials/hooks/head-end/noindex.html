@@ -1,0 +1,2 @@
+{{- /* Tag, author and publication-type list pages: not worth indexing; links on them are still followed. */ -}}
+{{- if in (slice "taxonomy" "term") .Kind }}<meta name="robots" content="noindex, follow">{{ end -}}

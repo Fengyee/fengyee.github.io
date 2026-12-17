@@ -6,13 +6,10 @@ permissions:
   contents: write
   pull-requests: write
 
-# Run workflow when a `.bib` file is added or updated in the `data/` folder
+# Manual only: publication pages are written by hand, and the automatic import on every
+# publications.bib push opened PRs (e.g. #7) that duplicated them under new slugs.
 on:
-  push:
-    branches: ['main']
-    paths: ['publications.bib']
-
-  # Allows you to run this workflow manually from the Actions tab
+  # Run it from the Actions tab if a bulk import is ever wanted again.
   workflow_dispatch:
 
 jobs:

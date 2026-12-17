@@ -540,3 +540,31 @@ body:has(.essay-lightbox[open]) { overflow: hidden; }
 @media (max-width: 640px) {
   .site-page .sp-entry { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Projects list and project pages (layouts/project), plain text pages such as Teaching & Service (layouts/page) */
+.site-page .sp-tagline { margin: 0; max-width: 62ch; font-size: 19px; line-height: 1.55; color: var(--ink-2); }
+.site-page .sp-tags { list-style: none; margin: 32px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.site-page .sp-tags li { padding: 3px 10px; border-radius: 6px; background: var(--surface); border: 1px solid var(--line); font-size: 13.5px; font-weight: 600; color: var(--ink-2); }
+.site-page .sp-projects { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-direction: column; gap: 24px; }
+.site-page .sp-project { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 24px; align-items: start; padding: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
+.site-page .sp-project-media { display: block; aspect-ratio: 4 / 3; border-radius: 10px; overflow: hidden; background: var(--tint); }
+.site-page .sp-project-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.site-page .sp-project-body { display: flex; flex-direction: column; gap: 8px; padding-top: 4px; }
+.site-page .sp-project-body .sp-item-venue { margin: 0; }
+.site-page .sp-project h2 { margin: 0; font-size: 24px; }
+.site-page .sp-project h2 a { color: var(--ink); }
+.site-page .sp-project h2 a:hover { color: var(--accent); }
+.site-page .sp-project-summary { margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+.site-page .sp-project-links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 4px 0 0; font-size: 15px; font-weight: 600; }
+.site-page .sp-text .sp-body { margin-top: 28px; }
+.site-page .sp-text .sp-body h2 { margin-top: 1.6em; }
+.site-page .sp-text .sp-body h3 { margin-top: 1.3em; }
+@media (max-width: 640px) {
+  .site-page .sp-project { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+}
+
+/* Mobile menu: the theme hides its toggle checkbox with display:none, so keyboard users could not open the menu.
+   Keep it visually hidden but focusable below the lg breakpoint, and show focus on the menu icon. */
+#nav-toggle.hidden { display: block; position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; opacity: 0; }
+#nav-toggle:focus-visible + label { outline: 2px solid #0b6e8f; outline-offset: 4px; border-radius: 4px; }
+@media (min-width: 1024px) { #nav-toggle.hidden { display: none; } }

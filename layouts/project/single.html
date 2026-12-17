@@ -1,0 +1,32 @@
+{{/* Project page in the site-page design: kicker, title, tagline, link buttons, figure, body and tags. No date line, share buttons, prev/next or author card. */}}
+{{ define "main" }}
+<div class="site-page">
+  <article class="sp-wrap sp-paper">
+    <header class="sp-head">
+      <p class="sp-kicker">
+        <span class="sp-pill">Project</span>
+        {{ with .Params.home_kicker }}<span>{{ . }}</span>{{ end }}
+      </p>
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.summary }}<p class="sp-tagline">{{ . | markdownify }}</p>{{ end }}
+      {{ with .Params.links }}
+      <div class="sp-links">
+        {{ range . }}<a class="hb-attachment-link" href="{{ .url | safeURL }}"{{ if strings.HasPrefix .url "http" }} target="_blank" rel="noopener"{{ end }}>{{ .name }}</a>{{ end }}
+      </div>
+      {{ end }}
+    </header>
+
+    {{ partial "site-page/figure.html" (dict "page" . "width" 960) }}
+
+    {{ with .Content }}
+    <div class="sp-body prose prose-slate">{{ . }}</div>
+    {{ end }}
+
+    {{ with .Params.tags }}
+    <ul class="sp-tags" aria-label="Topics">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+    {{ end }}
+
+    <footer class="sp-foot"><a href="{{ "projects/" | relURL }}">← All projects</a></footer>
+  </article>
+</div>
+{{ end }}

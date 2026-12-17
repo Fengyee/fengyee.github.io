@@ -46,6 +46,12 @@ timeout: 600000
 cascade:
   - reading_time: false
     backlinks: false
+  # Tag, author and publication-type pages are thin lists with the generic site description:
+  # keep them out of the sitemap (layouts/partials/hooks/head-end/noindex.html also marks them noindex).
+  - _target:
+      kind: '{taxonomy,term}'
+    sitemap:
+      disable: true
 taxonomies:
   author: authors
   tag: tags
