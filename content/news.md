@@ -1,5 +1,7 @@
 ---
 title: News Archive
+type: page
+summary: 'All news from Haoan Feng: papers, talks, internships and other updates, newest first.'
 ---
 
 * **[Dec. 2026]** Our journal extension of the [SIGSPATIAL 2026 poster paper on amortized terrain representations](/publication/feng-2026-amortized-terrain/), [Amortized Two-Level Implicit Neural Representations for Terrain Storage and Analysis](/publication/feng-2026-two-level-terrain-inr/), is under review at *ACM Transactions on Spatial Algorithms and Systems* (**TSAS**) and is now available on [arXiv](https://arxiv.org/abs/2612.20351).

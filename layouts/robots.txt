@@ -1,0 +1,6 @@
+User-agent: *
+{{/* Superseded CVs stay online so links already shared keep working (see archive/README.md), but search engines should only find the current one via /cv/. */ -}}
+{{ $cv := "" }}{{ range site.Home.Params.sections }}{{ if eq .block "academic-home" }}{{ $cv = .content.cv }}{{ end }}{{ end -}}
+{{ range (readDir "static/uploads") }}{{ if and (strings.HasPrefix .Name "cv_") (strings.HasSuffix .Name ".pdf") (ne (printf "uploads/%s" .Name) $cv) }}Disallow: /uploads/{{ .Name }}
+{{ end }}{{ end }}
+Sitemap: {{ "sitemap.xml" | absURL }}

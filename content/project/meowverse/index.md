@@ -9,7 +9,8 @@ tags:
   - visionOS
 
 image:
-  caption: 'Development-build screenshots (iOS simulator, Nov. 15, 2026); some screens may differ from the App Store release.'
+  caption: 'App Store screenshots of Meowverse 1.0 (English).'
+  alt_text: 'Three App Store screenshots of Meowverse: Bella asleep on the sofa in her room, playing with the feather wand, and the room in another theme.'
   focal_point: Center
 
 links:
@@ -26,7 +27,7 @@ home_tagline: 'Let your photos grow into your cat’s little world.'
 home_meta: 'On the App Store · Swift 6 · SwiftUI · RealityKit · 344 core-library tests'
 home_screens:
   - screen-room.jpg
-  - screen-memories.jpg
+  - screen-play.jpg
 ---
 
 **Meowverse** turns a growing pile of cat photos into a small room your cat lives in. File photos into the furniture your cat actually uses, such as the sofa it naps on or the sunny windowsill, and tap that piece later to revisit them. You can also rearrange the room, play with your cat using a feather wand, or keep a pixel cat on your Lock Screen.
@@ -38,4 +39,4 @@ home_screens:
 - **Source-available core.** The [MeowverseCore](https://github.com/Fengyee/meowverse-core) library (data model, photo handling, catalog and grid rules, persistence, backup validation) is public under the PolyForm Noncommercial License 1.0.0, with 344 passing tests.
 - **Built with AI coding agents.** I set the product direction and ship the releases; Claude (Anthropic) and Codex (OpenAI) helped with code and documentation. Creative ideas by Omucat.
 
-<small>Screenshots come from a development build on the iOS simulator; the in-app photo is a synthetic sample. The in-app cat is adapted from an early template, [“3d modelling my cat: Fripouille”](https://sketchfab.com/3d-models/3d-modelling-my-cat-fripouille-0ab14bf98e754f8d90fe1bf1c84ca66c) by guillaume bolis (2020), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Full notes: [attribution](https://github.com/Fengyee/meowverse-core/blob/main/docs/media/ATTRIBUTION.md). Screenshots and app icon © Meowverse, all rights reserved; they are not covered by this site's license.</small>
+<small>Screenshots are the Meowverse 1.0 App Store screenshots (Nov. 24, 2026); they show only the app's virtual room, with no photos. The in-app cat is adapted from an early template, [“3d modelling my cat: Fripouille”](https://sketchfab.com/3d-models/3d-modelling-my-cat-fripouille-0ab14bf98e754f8d90fe1bf1c84ca66c) by guillaume bolis (2020), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Full notes: [attribution](https://github.com/Fengyee/meowverse-core/blob/main/docs/media/ATTRIBUTION.md). Screenshots and app icon © Meowverse, all rights reserved; they are not covered by this site's license.</small>

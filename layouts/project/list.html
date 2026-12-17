@@ -1,0 +1,25 @@
+{{/* Projects list in the site-page design: one card per project with its app icon or image, tagline and links. */}}
+{{ define "main" }}
+<div class="site-page">
+  <div class="sp-wrap sp-list">
+    <header class="sp-list-head">
+      <h1>{{ .Title }}</h1>
+      {{ with .Content }}<div class="sp-intro">{{ . }}</div>{{ end }}
+    </header>
+    <ul class="sp-projects">
+      {{ range .Pages.ByDate.Reverse }}
+      {{ $img := partial "site-page/thumb.html" (dict "page" . "w" 280 "h" 210) }}
+      <li class="sp-project">
+        <a class="sp-project-media" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">{{ with $img }}<img src="{{ .RelPermalink }}" alt="" loading="lazy" width="{{ div .Width 3 }}" height="{{ div .Height 3 }}">{{ end }}</a>
+        <div class="sp-project-body">
+          {{ with .Params.home_kicker }}<p class="sp-item-venue">{{ . }}</p>{{ end }}
+          <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+          {{ with .Params.summary }}<p class="sp-project-summary">{{ . | markdownify }}</p>{{ end }}
+          {{ with .Params.links }}<p class="sp-project-links">{{ range . }}<a href="{{ .url | safeURL }}">{{ .name }}</a>{{ end }}</p>{{ end }}
+        </div>
+      </li>
+      {{ end }}
+    </ul>
+  </div>
+</div>
+{{ end }}

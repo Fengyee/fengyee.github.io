@@ -1,0 +1,12 @@
+{{/* Plain text page (e.g. Teaching & Service) in the site-page design: title, optional lead, body. No date line, share buttons, prev/next, author card or docs sidebar. */}}
+{{ define "main" }}
+<div class="site-page">
+  <article class="sp-wrap sp-paper sp-text">
+    <header class="sp-head">
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.lead }}<p class="sp-tagline">{{ . | markdownify }}</p>{{ end }}
+    </header>
+    <div class="sp-body prose prose-slate">{{ .Content }}</div>
+  </article>
+</div>
+{{ end }}
